@@ -669,6 +669,7 @@ Star this repo if you find it useful ⭐
 | [**✅AUTOMATIC1111 WebUI**](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | The most beginner-friendly free interface for running Stable Diffusion on your own machine. |Free|
 | [**✅Qwen-Image**](https://huggingface.co/Qwen) | Apache 2.0 license (clear commercial rights), particularly good at rendering readable text inside images. |Apache 2.0, Free|
 | [**EveryApp AI Image Generator**](https://everyapp.pro/ai-image-generator) | Describe a picture and get a finished image from a choice of nine models, including Nano Banana, Midjourney and FLUX.2. `Image, Web, Freemium` |Freemium|
+| [**FreeAIGenerator**](https://freeaigenerator.ai/ai-image-generator/) | Browser-based AI image generator with no account: text-to-image and image-to-image (uploads up to 10 MiB), one image every 30 days per browser, exports PNG/JPEG/WebP. | Free/Paid |
 </details>
 
 <details> 
